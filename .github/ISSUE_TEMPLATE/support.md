@@ -1,12 +1,14 @@
 ---
 name: Asset support
 about: Ask a question or report a problem with a TEOS asset
-title: "[Stylized Deadwood] "
+title: "[Pack name] "
 ---
 
 Please leave out receipts, private information and asset files.
 
 **Question or problem**
+
+**Pack name and version**
 
 **Unity and URP versions**
 
